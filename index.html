@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ashfaq Ahmed M — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="noise"></div>
+
+<header>
+  <a class="logo" href="#" data-page="home"><span class="dot"></span> AAM</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <nav id="siteNav">
+    <ul>
+      <li><a href="#" data-page="home" class="nav-link active">home</a></li>
+      <li><a href="#about" data-page="home" data-anchor="about" class="nav-link">about</a></li>
+      <li><a href="#skills" data-page="home" data-anchor="skills" class="nav-link">skills</a></li>
+      <li><a href="#" data-page="projects" class="nav-link">projects</a></li>
+      <li><a href="#" data-page="gallery" class="nav-link">gallery</a></li>
+      <li><a href="#contact" data-page="home" data-anchor="contact" class="nav-link nav-cta">contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ID card badge: lives at body level (not inside .hero) so it can be
+     dragged anywhere across the whole home page — every section here has
+     its own stacking context, and nesting the badge in .hero would trap
+     it behind them once dragged past the hero's bottom edge. -->
+<div class="idcard-wrap" id="idcardWrap">
+  <div class="idcard-mount"></div>
+  <svg class="idcard-rope" id="idcardRope" viewBox="0 0 320 480" preserveAspectRatio="none" aria-hidden="true">
+    <path id="idcardRopePath" d="M160,6 Q160,85 160,165" />
+  </svg>
+  <div class="idcard-clip" id="idcardClip"></div>
+  <div class="idcard" id="idcard">
+    <div class="idcard-hole"></div>
+    <img class="idcard-art" src="./assets/idcard.png" alt="Ashfaq Ahmed M — Campus to Corporate Club President ID card" draggable="false">
+  </div>
+</div>
+
+<!-- ============ HOME PAGE ============ -->
+<main class="page active" id="page-home">
+
+<section class="hero">
+  <div class="hero-grid-bg"></div>
+
+  <div class="terminal">
+    <div class="term-bar">
+      <span class="r"></span><span class="y"></span><span class="g"></span>
+      <span class="title">ashfaq@portfolio — zsh</span>
+    </div>
+    <div class="term-body" id="termBody"></div>
+  </div>
+  <div class="hero-sub">
+    <span class="hand">building things that are secure, fast, and don't look like everyone else's ✎</span>
+  </div>
+  <div class="scroll-cue"><div class="bar"></div>scroll</div>
+</section>
+
+<section id="about">
+  <div class="eyebrow">01 / about</div>
+  <h2 class="reveal">Who's compiling this page</h2>
+  <div class="about-wrap">
+    <div class="log-card tagged reveal" data-tag="~/about.log">
+      <p>Hi, I'm <span class="circled">Ashfaq Ahmed M</span> — a Computer Science and Engineering student with a strong pull toward Software Development, Network Security, and UI/UX Design.</p>
+      <p>I enjoy building modern, user-focused digital experiences while continuously learning new technologies and solving real-world problems. My journey combines creativity with technology — from designing intuitive interfaces and developing web applications, to exploring cybersecurity concepts and networking.</p>
+      <p>Beyond academics, I lead technical initiatives, collaborate on projects, and contribute to developer communities. I believe in continuous learning, teamwork, and turning ideas into impactful products.</p>
+      <div class="stat-row">
+        <div class="stat"><b>CSE</b><span>Undergraduate</span></div>
+        <div class="stat"><b>Sec + Dev</b><span>Dual focus</span></div>
+        <div class="stat"><b>C3 Club</b><span>President</span></div>
+      </div>
+    </div>
+    <div class="goal-note reveal stagger" style="--d:1">
+      My goal is to become a skilled <span class="accent">Software Engineer</span> and <span class="accent">Network Security professional</span> who builds secure, scalable, and meaningful technology that makes a real, positive impact.
+    </div>
+  </div>
+
+  <div class="logoloop-block reveal stagger" style="--d:2">
+    <div class="logoloop-label"><span class="prompt">$</span> ls /usr/local/toolbox</div>
+    <div class="logoloop logoloop--fade logoloop--scale-hover" id="logoLoop" style="--logoloop-gap:44px; --logoloop-logoHeight:32px;">
+      <div class="logoloop__track" id="logoLoopTrack">
+        <ul class="logoloop__list" id="logoLoopList" role="list">
+          <li class="logoloop__item" style="--brand:252,198,36"><a class="logoloop__link" href="https://www.linux.org" target="_blank" rel="noreferrer noopener" aria-label="Linux"><img src="https://cdn.simpleicons.org/linux/ffffff" alt="Linux" title="Linux" loading="lazy" decoding="async" draggable="false"></a></li>
+          <li class="logoloop__item" style="--brand:36,150,237"><a class="logoloop__link" href="https://www.docker.com" target="_blank" rel="noreferrer noopener" aria-label="Docker"><img src="https://cdn.simpleicons.org/docker/2496ED" alt="Docker" title="Docker" loading="lazy" decoding="async" draggable="false"></a></li>
+          <li class="logoloop__item" style="--brand:4,159,217"><a class="logoloop__link" href="https://www.netacad.com/courses/packet-tracer" target="_blank" rel="noreferrer noopener" aria-label="Cisco Packet Tracer"><img src="https://cdn.simpleicons.org/cisco/ffffff" alt="Cisco Packet Tracer" title="Cisco Packet Tracer" loading="lazy" decoding="async" draggable="false"></a></li>
+          <li class="logoloop__item" style="--brand:0,122,204"><a class="logoloop__link" href="https://code.visualstudio.com" target="_blank" rel="noreferrer noopener" aria-label="VS Code"><img src="https://cdn.simpleicons.org/visualstudiocode/007ACC" alt="VS Code" title="VS Code" loading="lazy" decoding="async" draggable="false"></a></li>
+          <li class="logoloop__item" style="--brand:242,78,30"><a class="logoloop__link" href="https://figma.com" target="_blank" rel="noreferrer noopener" aria-label="Figma"><img src="https://cdn.simpleicons.org/figma/F24E1E" alt="Figma" title="Figma" loading="lazy" decoding="async" draggable="false"></a></li>
+          <li class="logoloop__item" style="--brand:255,107,74"><a class="logoloop__link" href="https://nmap.org" target="_blank" rel="noreferrer noopener" aria-label="Nmap"><img src="https://cdn.simpleicons.org/nmap/ffffff" alt="Nmap" title="Nmap" loading="lazy" decoding="async" draggable="false"></a></li>
+          <li class="logoloop__item" style="--brand:233,84,32"><a class="logoloop__link" href="https://ubuntu.com" target="_blank" rel="noreferrer noopener" aria-label="Ubuntu"><img src="https://cdn.simpleicons.org/ubuntu/E95420" alt="Ubuntu" title="Ubuntu" loading="lazy" decoding="async" draggable="false"></a></li>
+          <li class="logoloop__item" style="--brand:255,212,59"><a class="logoloop__link" href="https://www.python.org" target="_blank" rel="noreferrer noopener" aria-label="Python"><img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" title="Python" loading="lazy" decoding="async" draggable="false"></a></li>
+          <li class="logoloop__item" style="--brand:227,79,38"><a class="logoloop__link" href="https://developer.mozilla.org/docs/Web/HTML" target="_blank" rel="noreferrer noopener" aria-label="HTML5"><img src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML5" title="HTML5" loading="lazy" decoding="async" draggable="false"></a></li>
+          <li class="logoloop__item" style="--brand:21,114,182"><a class="logoloop__link" href="https://developer.mozilla.org/docs/Web/CSS" target="_blank" rel="noreferrer noopener" aria-label="CSS3"><img src="https://cdn.simpleicons.org/css3/1572B6" alt="CSS3" title="CSS3" loading="lazy" decoding="async" draggable="false"></a></li>
+          <li class="logoloop__item" style="--brand:22,121,167"><a class="logoloop__link" href="https://www.wireshark.org" target="_blank" rel="noreferrer noopener" aria-label="Wireshark"><img src="https://cdn.simpleicons.org/wireshark/1679A7" alt="Wireshark" title="Wireshark" loading="lazy" decoding="async" draggable="false"></a></li>
+          <li class="logoloop__item" style="--brand:240,80,50"><a class="logoloop__link" href="https://git-scm.com" target="_blank" rel="noreferrer noopener" aria-label="Git"><img src="https://cdn.simpleicons.org/git/F05032" alt="Git" title="Git" loading="lazy" decoding="async" draggable="false"></a></li>
+          <li class="logoloop__item" style="--brand:62,224,138"><a class="logoloop__link" href="https://github.com/ashfaq-ahmed02" target="_blank" rel="noreferrer noopener" aria-label="GitHub"><img src="https://cdn.simpleicons.org/github/ffffff" alt="GitHub" title="GitHub" loading="lazy" decoding="async" draggable="false"></a></li>
+          <li class="logoloop__item" style="--brand:32,136,255"><a class="logoloop__link" href="https://github.com/features/actions" target="_blank" rel="noreferrer noopener" aria-label="GitHub Actions"><img src="https://cdn.simpleicons.org/githubactions/2088FF" alt="GitHub Actions" title="GitHub Actions" loading="lazy" decoding="async" draggable="false"></a></li>
+          <li class="logoloop__item" style="--brand:122,162,247"><a class="logoloop__link" href="#" aria-label="CMD"><img src="https://cdn.simpleicons.org/windowsterminal/ffffff" alt="CMD" title="CMD" loading="lazy" decoding="async" draggable="false"></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="eyebrow">02 / what I do</div>
+  <h2 class="reveal">Tools I reach for</h2>
+  <p class="section-intro">Six areas I keep coming back to — some in class, some at 2am on a side project.</p>
+  <div class="tiles">
+    <div class="tile reveal stagger" style="--d:0"><span class="ico">💻</span><span class="mark">yes!</span><h3>Software Development</h3><p>Turning ideas into working, maintainable code.</p></div>
+    <div class="tile reveal stagger" style="--d:1"><span class="ico">🔒</span><span class="mark">locked in</span><h3>Network Security</h3><p>Understanding systems well enough to defend them.</p></div>
+    <div class="tile reveal stagger" style="--d:2"><span class="ico">🎨</span><span class="mark">✎ sketch</span><h3>UI/UX Design</h3><p>Interfaces that feel obvious in hindsight.</p></div>
+    <div class="tile reveal stagger" style="--d:3"><span class="ico">🌐</span><span class="mark">shipped</span><h3>Web Development</h3><p>Full-stack builds, from layout to logic.</p></div>
+    <div class="tile reveal stagger" style="--d:4"><span class="ico">🚀</span><span class="mark">forked</span><h3>Open Source & GitHub</h3><p>Learning in public, one PR at a time.</p></div>
+    <div class="tile reveal stagger" style="--d:5"><span class="ico">🤖</span><span class="mark">exploring</span><h3>AI & Automation</h3><p>Curious about where automation actually helps.</p></div>
+  </div>
+</section>
+
+<section id="focus">
+  <div class="eyebrow">03 / focus areas</div>
+  <h2 class="reveal">How the pieces fit together</h2>
+  <div class="focus-wrap">
+    <div class="focus-item reveal stagger" style="--d:0">
+      <div class="focus-tag">build</div>
+      <div><h4>Software Development</h4><p>Writing functional, real-world applications — the foundation everything else is built on top of.</p></div>
+    </div>
+    <div class="focus-item reveal stagger" style="--d:1">
+      <div class="focus-tag">defend</div>
+      <div><h4>Network Security</h4><p>Studying how systems break so I can help make sure they don't.</p></div>
+    </div>
+    <div class="focus-item reveal stagger" style="--d:2">
+      <div class="focus-tag">design</div>
+      <div><h4>UI/UX Design</h4><p>Making the secure and the functional also feel intuitive and good to use.</p></div>
+    </div>
+    <div class="focus-item reveal stagger" style="--d:3">
+      <div class="focus-tag">lead</div>
+      <div><h4>Community & Leadership</h4><p>President of C3 — leading fellow students from campus into corporate-ready careers. <a href="#" data-page="gallery" class="nav-link" style="color:var(--green); text-decoration:underline;">See more →</a></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="eyebrow" style="justify-content:center;">04 / contact</div>
+  <h2 class="reveal">Let's build something</h2>
+  <div class="terminal">
+    <div class="term-bar"><span class="r"></span><span class="y"></span><span class="g"></span><span class="title">reach-out.sh</span></div>
+    <div class="term-body">
+      <div class="term-line"><span class="prompt">$</span> ./say_hello.sh --to=ashfaq</div>
+      <div class="term-line term-out">→ open to internships, collabs, and interesting problems.</div>
+    </div>
+  </div>
+  <div class="contact-links">
+    <a href="mailto:ashfaqashu689@gmail.com">✉ Email</a>
+    <a href="https://github.com/ashfaq-ahmed02" target="_blank" rel="noopener">⌥ GitHub</a>
+    <a href="https://www.linkedin.com/in/ashfaq-ahmed-m-b3a49a2a5/" target="_blank" rel="noopener">in LinkedIn</a>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ PROJECTS PAGE ============ -->
+<main class="page" id="page-projects">
+
+<div class="page-hero">
+  <div class="eyebrow">$ ls ~/projects</div>
+  <h1>Things I've built (and one still compiling)</h1>
+  <p>A mix of live client work, an in-progress security build, an automated delivery pipeline, and UI/UX design — different disciplines, same attention to detail.</p>
+</div>
+
+<section style="padding-top:20px;">
+  <div class="repo-grid">
+
+    <div class="repo-card reveal stagger" style="--d:0">
+      <span class="mark">psst — early days</span>
+      <div class="repo-top">
+        <span class="repo-icon">🛡️</span>
+        <span class="pill upcoming">🚧 Building</span>
+      </div>
+      <h3>Firewall</h3>
+      <p class="desc">A network security project currently in active development — designing and implementing firewall rules and traffic-filtering logic from the ground up.</p>
+      <div class="progress-wrap">
+        <div class="progress-label"><span>Progress</span><b>65%</b></div>
+        <div class="progress-track"><div class="progress-fill"></div></div>
+      </div>
+      <div class="tech-tags"><span>Networking</span><span>Security</span><span>In Progress</span></div>
+      <span class="repo-link disabled">Not live yet <span class="arrow">↗</span></span>
+    </div>
+
+    <div class="repo-card reveal stagger" style="--d:1">
+      <span class="mark">shipped ✎</span>
+      <div class="repo-top">
+        <span class="repo-icon">🌐</span>
+        <span class="pill live">Live</span>
+      </div>
+      <h3>Client Portfolio</h3>
+      <p class="desc">A custom portfolio website built for a client from scratch — clean layout, responsive design, and smooth interactions with no framework overhead.</p>
+      <div class="tech-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+      <a class="repo-link" href="https://portfolio-7aab1.web.app/#" target="_blank" rel="noopener">View live site <span class="arrow">↗</span></a>
+    </div>
+
+    <div class="repo-card reveal stagger" style="--d:2">
+      <span class="mark">✎ sketch</span>
+      <div class="repo-top">
+        <span class="repo-icon">🏥</span>
+        <span class="pill design">Design</span>
+      </div>
+      <h3>Hospital Management — SaaS</h3>
+      <p class="desc">UI/UX design for a hospital management SaaS platform — mapping user flows for staff and admins, then designing clean, usable screens around them.</p>
+      <div class="tech-tags"><span>Figma</span><span>UI/UX</span><span>SaaS</span></div>
+      <a class="repo-link" href="https://www.figma.com/design/4w6Bjx4Val57BuJFwtFVx9/Untitled?node-id=0-1&t=I0XZUSTQqdsvr99o-1" target="_blank" rel="noopener">Open in Figma <span class="arrow">↗</span></a>
+    </div>
+
+    <div class="repo-card reveal stagger" style="--d:3">
+      <span class="mark">shipped ✎</span>
+      <div class="repo-top">
+        <span class="repo-icon">🌐</span>
+        <span class="pill live">Live</span>
+      </div>
+      <h3>Aabid Portfolio</h3>
+      <p class="desc">Client project of portfolio made with HTML, CSS, JS.</p>
+      <div class="tech-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+      <a class="repo-link" href="https://aabidportfolio4.vercel.app/" target="_blank" rel="noopener">View live site <span class="arrow">↗</span></a>
+    </div>
+
+    <div class="repo-card reveal stagger" style="--d:4">
+      <span class="mark">green build ✓</span>
+      <div class="repo-top">
+        <span class="repo-icon">🐳</span>
+        <span class="pill pipeline">Automated</span>
+      </div>
+      <h3>CI/CD Automation Pipeline</h3>
+      <p class="desc">An automated delivery pipeline built with GitHub Actions — every push to main runs the Pytest suite, then builds and publishes a versioned Docker image straight to Docker Hub.</p>
+      <ul class="repo-points">
+        <li>GitHub Actions workflow runs the full Python test suite on every push to main.</li>
+        <li>Pytest integrated for automated validation before any image gets built.</li>
+        <li>Docker images built on green runs and published, versioned, to Docker Hub.</li>
+      </ul>
+      <div class="tech-tags"><span>Python</span><span>Pytest</span><span>GitHub Actions</span><span>Docker</span><span>Docker Hub</span></div>
+      <a class="repo-link" href="https://github.com/ashfaq-ahmed02" target="_blank" rel="noopener">View on GitHub <span class="arrow">↗</span></a>
+    </div>
+
+  </div>
+</section>
+
+<section class="contact" style="padding-top:20px;">
+  <div class="eyebrow" style="justify-content:center;">next</div>
+  <h2 class="reveal">Got a project in mind?</h2>
+  <div class="contact-links">
+    <a href="mailto:ashfaqashu689@gmail.com">✉ Email</a>
+    <a href="https://github.com/ashfaq-ahmed02" target="_blank" rel="noopener">⌥ GitHub</a>
+    <a href="https://www.linkedin.com/in/ashfaq-ahmed-m-b3a49a2a5/" target="_blank" rel="noopener">in LinkedIn</a>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ GALLERY PAGE ============ -->
+<main class="page" id="page-gallery">
+
+<div class="page-hero">
+  <div class="eyebrow">05 / community & leadership</div>
+  <h1>Off the screen, on the mic</h1>
+  <p>Leading sessions, running workshops, and building a community of students who learn by doing.</p>
+</div>
+
+<section style="padding-top:10px;">
+  <div class="leader-card reveal">
+    <div class="leader-photo">
+      <img src="./assets/gallery-1.jpg" alt="Ashfaq Ahmed M speaking with a microphone at a C3 technical session" loading="lazy">
+      <span class="role-tag">President, C3</span>
+    </div>
+    <div class="leader-body">
+      <div class="club">C3 — Campus to Corporate Club</div>
+      <h3>President</h3>
+      <div class="role">March 2026 – Present</div>
+      <p>C3 (Campus to Corporate Club) is a student-led technical community dedicated to bridging the gap between academic learning and industry expectations. As President, I lead a team of passionate students in organizing technical sessions, hands-on workshops, and collaborative learning activities that help members build practical skills and prepare for their careers.</p>
+      <p>Our focus is on creating a culture of continuous learning through topics such as software development, networking, cybersecurity, Git & GitHub, AI, cloud technologies, hackathons, and career development. By encouraging peer-to-peer learning and teamwork, C3 empowers students to gain real-world experience, improve problem-solving skills, and grow into industry-ready professionals.</p>
+      <p>Through C3, I have strengthened my leadership, communication, project management, and mentoring skills while helping fellow students learn, collaborate, and achieve their goals.</p>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0;">
+  <div class="eyebrow">snapshots</div>
+  <h2 class="reveal">From the sessions</h2>
+  <p class="section-intro">A scattered stack of moments from workshops and talks — click any photo to zoom in.</p>
+
+  <div class="scatter-wall" id="galleryGrid">
+    <figure class="scatter-item reveal stagger" style="--d:0; --rot:-6deg; --x:0px; --y:14px;" data-full="./assets/gallery-1.jpg" data-index="0">
+      <div class="scatter-photo">
+        <img src="./assets/gallery-1.jpg" alt="Speaking at a C3 Sprintathon session" loading="lazy">
+      </div>
+      <figcaption>Sprintathon — opening talk</figcaption>
+    </figure>
+    <figure class="scatter-item reveal stagger" style="--d:1; --rot:4deg; --x:0px; --y:-10px;" data-full="./assets/gallery-2.jpg" data-index="1">
+      <div class="scatter-photo">
+        <img src="./assets/gallery-2.jpg" alt="Presenting to the room during a technical session" loading="lazy">
+      </div>
+      <figcaption>Leading a technical session</figcaption>
+    </figure>
+    <figure class="scatter-item reveal stagger" style="--d:2; --rot:-3deg; --x:0px; --y:22px;" data-full="./assets/gallery-3.jpg" data-index="2">
+      <div class="scatter-photo">
+        <img src="./assets/gallery-3.jpg" alt="Working on a design tool during a live demo" loading="lazy">
+      </div>
+      <figcaption>Live UI demo walkthrough</figcaption>
+    </figure>
+    <figure class="scatter-item reveal stagger" style="--d:3; --rot:7deg; --x:0px; --y:-6px;" data-full="./assets/gallery-4.jpg" data-index="3">
+      <div class="scatter-photo">
+        <img src="./assets/gallery-4.jpg" alt="Discussing a project with fellow C3 members" loading="lazy">
+      </div>
+      <figcaption>Group discussion, C3 workshop</figcaption>
+    </figure>
+    <figure class="scatter-item reveal stagger" style="--d:4; --rot:-5deg; --x:0px; --y:12px;" data-full="./assets/gallery-5.jpg" data-index="4">
+      <div class="scatter-photo">
+        <img src="./assets/gallery-5.jpg" alt="Team huddle during a Q&A" loading="lazy">
+      </div>
+      <figcaption>Q&A with the team</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="contact" style="padding-top:20px;">
+  <div class="eyebrow" style="justify-content:center;">next</div>
+  <h2 class="reveal">Want C3 at your event?</h2>
+  <div class="contact-links">
+    <a href="mailto:ashfaqashu689@gmail.com">✉ Email</a>
+    <a href="https://github.com/ashfaq-ahmed02" target="_blank" rel="noopener">⌥ GitHub</a>
+    <a href="https://www.linkedin.com/in/ashfaq-ahmed-m-b3a49a2a5/" target="_blank" rel="noopener">in LinkedIn</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  built from scratch — no template, just terminal and ink.
+</footer>
+
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close">✕</button>
+  <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Previous photo">‹</button>
+  <button class="lightbox-nav next" id="lightboxNext" aria-label="Next photo">›</button>
+  <div class="lightbox-stage">
+    <div class="lightbox-photo">
+      <img id="lightboxImg" src="" alt="">
+    </div>
+    <div class="lightbox-note" id="lightboxNote"></div>
+  </div>
+  <div class="lightbox-count"><span id="lightboxCount"></span></div>
+</div>
+
+<script src="nav.js"></script>
+
+</body>
+</html>
