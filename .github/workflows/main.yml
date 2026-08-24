@@ -1,0 +1,100 @@
+name: CI/CD — validate and deploy portfolio
+
+# CI runs on every push AND every pull request targeting main — so a broken
+# change gets caught before it's even merged, not just before it's deployed.
+# CD (the actual deploy) only runs on pushes to main itself.
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  # ───────────────────────── CI ─────────────────────────
+  # Nothing gets deployed until every check here passes.
+  ci:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check core files exist
+        run: |
+          test -f index.html
+          test -f style.css
+          test -f nav.js
+          echo "OK — index.html, style.css, nav.js all present."
+
+      - name: Check every asset referenced in index.html actually exists
+        # This is the exact bug you hit earlier: index.html pointed at
+        # ./assets/idcard.png but the real file was idcard (2).png.
+        # This step catches that automatically, before it ever goes live.
+        run: |
+          MISSING=0
+          for path in $(grep -oE '(src|href)="\./assets/[^"]+"' index.html | sed -E 's/^(src|href)="//; s/"$//'); do
+            if [ ! -f "$path" ]; then
+              echo "::error::Missing asset referenced in index.html: $path"
+              MISSING=1
+            fi
+          done
+          if [ "$MISSING" -eq 1 ]; then
+            echo "One or more referenced assets are missing. Fix the filename or path."
+            exit 1
+          fi
+          echo "OK — every asset path in index.html resolves to a real file."
+
+      - name: Check JavaScript syntax (nav.js)
+        run: node --check nav.js
+
+      - name: Check CSS braces are balanced (style.css)
+        run: |
+          python3 -c "
+          css = open('style.css').read()
+          opens, closes = css.count('{'), css.count('}')
+          print(f'Open braces: {opens}, close braces: {closes}')
+          assert opens == closes, f'Mismatched braces in style.css ({opens} open vs {closes} close)'
+          print('OK — braces balanced.')
+          "
+
+      - name: Lint HTML structure
+        run: npx --yes htmlhint index.html
+
+  # ───────────────────────── CD ─────────────────────────
+  # Only reachable if ci passed. Only actually deploys on a real push to
+  # main — not on pull requests, which only need the ci checks.
+  build:
+    needs: ci
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload site as Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "."
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
