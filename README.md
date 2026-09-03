@@ -1,279 +1,375 @@
-# ✦ Ashfaq Ahmed — Personal Portfolio
+# ✦ Ashfaq Ahmed — Developer • Designer • DevOps Learner
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Portfolio-Ashfaq%20Ahmed-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
-  <img src="https://img.shields.io/badge/Status-Live-22c55e?style=for-the-badge" alt="Status">
-  <img src="https://img.shields.io/badge/Framework-None-3ee08a?style=for-the-badge" alt="Framework">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,100:2563EB&height=220&section=header&text=ASHFAQ%20AHMED&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20UI%2FUX%20Designer%20%7C%20DevOps%20%7C%20Cybersecurity&descAlignY=60&descSize=18" width="100%" />
 </p>
 
 <p align="center">
-  <strong>A modern personal portfolio showcasing my journey in software development, UI/UX, DevOps, cybersecurity, and creative design.</strong>
+  <a href="https://ashfaq-ahmed02.github.io/new-portfoliome/">
+    <img src="https://img.shields.io/badge/🌐%20Live%20Portfolio-2563EB?style=for-the-badge" alt="Portfolio">
+  </a>
+  <a href="https://github.com/YOUR_USERNAME">
+    <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+  <a href="https://www.linkedin.com/in/YOUR_USERNAME/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
 </p>
 
 <p align="center">
-  <a href="#-about">About</a> •
-  <a href="#-tech-stack">Tech Stack</a> •
-  <a href="#-features">Features</a> •
-  <a href="#-projects">Projects</a> •
-  <a href="#-getting-started">Getting Started</a> •
-  <a href="#-contact">Contact</a>
+  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=2563EB&style=flat-square" alt="Profile Views">
+  <img src="https://img.shields.io/github/last-commit/YOUR_USERNAME/YOUR_REPOSITORY?style=flat-square&color=22C55E" alt="Last Commit">
+  <img src="https://img.shields.io/badge/Status-Actively%20Learning-22C55E?style=flat-square" alt="Status">
 </p>
 
 ---
 
-## 🧑‍💻 About
+## 👋 About Me
 
-Hi, I'm **Ashfaq Ahmed**, a Computer Science Engineering student and software developer passionate about building useful, visually engaging, and scalable digital experiences.
+Hi! I'm **Ashfaq Ahmed**, a Computer Science & Engineering student and software developer who enjoys building **useful, scalable, secure, and visually engaging digital experiences**.
 
-My interests span across:
-
-* 💻 Software Development
-* 🎨 UI/UX & Creative Design
-* ☁️ Cloud & DevOps
-* 🔐 Network Security
-* 🚀 Automation & CI/CD
-* 🧩 Problem Solving
-* 🎬 Visual & Creative Content
-
-I enjoy combining **technology + design** to create products that are functional, accessible, and visually appealing.
-
----
-
-## ✨ Portfolio Highlights
-
-| Area           | Focus                                  |
-| -------------- | -------------------------------------- |
-| 💻 Development | Python, HTML, CSS, JavaScript          |
-| 🎨 Design      | Figma, Canva                           |
-| ☁️ DevOps      | Docker, GitHub Actions, CI/CD          |
-| 🔐 Security    | Networking, Linux, Nmap, Wireshark     |
-| 🗄️ Database   | SQL, SQLite, MySQL                     |
-| ☁️ Cloud       | Google Cloud, Cloud Fundamentals       |
-| 🔧 Tools       | Git, GitHub, VS Code                   |
-| 🎬 Creative    | CapCut, DaVinci Resolve, After Effects |
-
----
-
-## 🛠️ Tech Stack
-
-### Languages
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL">
-</p>
-
-### Frameworks & Backend
-
-<p>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js">
-</p>
-
-### DevOps & Cloud
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
-  <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terraform">
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud">
-</p>
-
-### Security & Networking
-
-<p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/Nmap-4682B4?style=flat-square" alt="Nmap">
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark">
-</p>
-
-### Design & Creative Tools
-
-<p>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma">
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white" alt="Canva">
-  <img src="https://img.shields.io/badge/CapCut-000000?style=flat-square&logo=capcut&logoColor=white" alt="CapCut">
-  <img src="https://img.shields.io/badge/DaVinci_Resolve-233A51?style=flat-square&logo=davinciresolve&logoColor=white" alt="DaVinci Resolve">
-  <img src="https://img.shields.io/badge/After_Effects-9999FF?style=flat-square&logo=adobeaftereffects&logoColor=white" alt="After Effects">
-</p>
-
----
-
-## 🚀 Features
-
-### 🎯 Modern Portfolio Interface
-
-* Clean and responsive UI
-* Minimal modern design
-* Mobile-friendly layout
-* Smooth navigation
-* Interactive sections
-* Project showcase
-* Skills & technology section
-* Contact section
-
-### 🧑‍💻 Developer Profile
-
-The portfolio highlights:
-
-* Professional introduction
-* Technical skills
-* Development experience
-* Projects
-* Education
-* Creative skills
-* Contact information
-
-### ⚡ Performance
-
-The website is designed to be:
-
-* Lightweight
-* Fast-loading
-* Responsive
-* Easy to maintain
-* Easy to deploy
-
----
-
-## 📂 Project Structure
+I'm interested in combining **software development + design + DevOps + cybersecurity** to understand the complete journey of a product — from an idea and UI design to development, testing, deployment, and security.
 
 ```text
-portfolio/
-│
-├── index.html
-│
-├── css/
-│   └── style.css
-│
-├── js/
-│   └── script.js
-│
-├── assets/
-│   ├── images/
-│   ├── icons/
-│   └── resume/
-│
-├── README.md
-└── LICENSE
+┌──────────────────────────────────────────────────────────┐
+│                    ASHFAQ AHMED                          │
+├──────────────────────────────────────────────────────────┤
+│  💻 Software Development                                │
+│  🎨 UI/UX & Creative Design                             │
+│  ☁️ Cloud & DevOps                                      │
+│  🔐 Network Security                                    │
+│  🚀 Automation & CI/CD                                  │
+│  🧩 Problem Solving                                     │
+│  🎬 Creative Content                                    │
+└──────────────────────────────────────────────────────────┘
 ```
+
+> **Technology + Design + Security = Better Digital Experiences**
 
 ---
 
-## 🖥️ Website Sections
+# 🧠 What I Do
+
+<table>
+<tr>
+<td width="33%" align="center">
+
+### 💻 Development
+
+Building web applications, APIs and software solutions.
+
+**Python • JavaScript • HTML • CSS • SQL**
+
+</td>
+
+<td width="33%" align="center">
+
+### 🎨 Design
+
+Creating clean interfaces and visual experiences.
+
+**Figma • Canva • UI/UX**
+
+</td>
+
+<td width="33%" align="center">
+
+### ☁️ DevOps
+
+Learning automation, containers and deployment.
+
+**Git • Docker • CI/CD • Terraform**
+
+</td>
+</tr>
+
+<tr>
+<td width="33%" align="center">
+
+### 🔐 Security
+
+Exploring networking and cybersecurity.
+
+**Linux • Nmap • Wireshark**
+
+</td>
+
+<td width="33%" align="center">
+
+### ☁️ Cloud
+
+Building foundations in cloud technologies.
+
+**Google Cloud • Cloud Fundamentals**
+
+</td>
+
+<td width="33%" align="center">
+
+### 🎬 Creative
+
+Turning ideas into visual content.
+
+**CapCut • DaVinci Resolve • After Effects**
+
+</td>
+</tr>
+</table>
+
+---
+
+# 🛠️ Tech Stack
+
+## 💻 Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,html,css,js,mysql" alt="Languages">
+</p>
+
+| Technology   | Focus                             |
+| ------------ | --------------------------------- |
+| 🐍 Python    | Application & Backend Development |
+| 🌐 HTML5     | Web Structure                     |
+| 🎨 CSS3      | UI & Responsive Design            |
+| ⚡ JavaScript | Web Interactivity                 |
+| 🗄️ SQL      | Database Management               |
+
+---
+
+## ⚙️ Frameworks & Backend
+
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs" alt="Backend Technologies">
+</p>
+
+* **FastAPI**
+* **Node.js**
+* **REST APIs**
+* **Backend Development**
+
+---
+
+## ☁️ DevOps & Cloud
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,docker,githubactions,terraform,gcp" alt="DevOps and Cloud">
+</p>
 
 ```text
-Home
+Git
  │
- ├── Hero
+ ├── GitHub
  │
- ├── About Me
+ ├── Docker
  │
- ├── Skills
+ ├── GitHub Actions
  │
- ├── Experience
+ ├── CI/CD
  │
- ├── Projects
+ ├── Terraform
  │
- ├── Education
- │
- ├── Creative Skills
- │
- └── Contact
+ └── Google Cloud
 ```
 
 ---
 
-## 📸 Preview
+## 🔐 Security & Networking
 
-> Add screenshots of your portfolio here.
-
-```html
-<p align="center">
-  <img src="assets/images/portfolio-preview.png" alt="Portfolio Preview" width="90%">
+<p>
+<img src="https://skillicons.dev/icons?i=linux" alt="Linux">
 </p>
-```
 
-You can replace the image with your actual portfolio screenshot.
+<p>
+<img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge" alt="Nmap">
+<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark">
+</p>
+
+**Areas of interest:**
+
+* 🌐 Networking
+* 🐧 Linux
+* 🔎 Network Analysis
+* 🛡️ Network Security
+* 🔍 Nmap
+* 📡 Wireshark
 
 ---
 
-## 📌 Featured Projects
+## 🎨 Design & Creative Tools
 
-### 🔐 RuShield
+<p>
+<img src="https://skillicons.dev/icons?i=figma" alt="Figma">
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva">
+<img src="https://img.shields.io/badge/CapCut-111827?style=for-the-badge&logo=capcut&logoColor=white" alt="CapCut">
+<img src="https://img.shields.io/badge/DaVinci%20Resolve-233A51?style=for-the-badge&logo=davinciresolve&logoColor=white" alt="DaVinci Resolve">
+<img src="https://img.shields.io/badge/After%20Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white" alt="After Effects">
+</p>
+
+---
+
+# 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+
+## 🔐 RuShield
 
 A firewall monitoring and security project designed to analyze and manage firewall logs.
 
-**Tech:** Python • Flask • SQLite/MySQL • Security
+**Stack**
+
+`Python` `Flask` `SQLite` `MySQL` `Security`
+
+**Focus**
+
+> Firewall monitoring • Log analysis • Security
+
+</td>
+
+<td width="50%">
+
+## 🌐 Helpmee.in
+
+A web-based platform focused on creating a simple and accessible digital experience.
+
+**Stack**
+
+`HTML` `CSS` `JavaScript`
+
+**Focus**
+
+> Web Development • UI • User Experience
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+## 👁️ VisionX
+
+A creative technology project combining visual interaction with modern web experiences.
+
+**Stack**
+
+`HTML` `CSS` `JavaScript` `UI/UX`
+
+**Focus**
+
+> Creative Technology • Interaction • Design
+
+</td>
+
+<td width="50%">
+
+## 🏠 The Soiree House
+
+A visually focused website project built around elegant presentation and user experience.
+
+**Stack**
+
+`HTML` `CSS` `JavaScript` `Figma`
+
+**Focus**
+
+> Web Design • UI/UX • Creative Development
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+## 📱 PrintMate
+
+An application developed during internship with a focus on practical application development and user interaction.
+
+**Stack**
+
+`Application Development` `UI/UX` `Database`
+
+**Focus**
+
+> Application Development • UI • Database
+
+</td>
+
+<td width="50%">
+
+## 🧩 More Projects
+
+More experiments, learning projects and technical work are continuously being added.
+
+**Explore**
+
+> GitHub repositories • Experiments • DevOps labs
+
+</td>
+</tr>
+</table>
 
 ---
 
-### 🌐 Helpmee.in
-
-A web-based platform designed to provide a simple and accessible digital experience.
-
-**Tech:** HTML • CSS • JavaScript
-
----
-
-### 👁️ VisionX
-
-A creative technology project focused on combining visual interaction with modern web experiences.
-
-**Tech:** HTML • CSS • JavaScript • UI/UX
-
----
-
-### 🏠 The Soiree House
-
-A visually focused website project designed around elegant presentation and user experience.
-
-**Tech:** HTML • CSS • JavaScript • Figma
-
----
-
-### 📱 PrintMate
-
-A project developed during internship with a focus on practical application development and user interaction.
-
-**Tech:** Application Development • UI/UX • Database
-
----
-
-## 🧩 Development Workflow
+# 🔄 My Development Workflow
 
 ```text
-Idea
-  ↓
-Research
-  ↓
-UI/UX Design
-  ↓
-Development
-  ↓
-Testing
-  ↓
-Git
-  ↓
-GitHub
-  ↓
-CI/CD
-  ↓
-Deployment
+                         💡 IDEA
+                           │
+                           ▼
+                     🔎 RESEARCH
+                           │
+                           ▼
+                     🎨 UI / UX
+                           │
+                           ▼
+                     💻 DEVELOPMENT
+                           │
+                           ▼
+                      🧪 TESTING
+                           │
+                           ▼
+                        📦 GIT
+                           │
+                           ▼
+                       🐙 GITHUB
+                           │
+                           ▼
+                     ⚙️ CI / CD
+                           │
+                           ▼
+                      ☁️ DEPLOY
+                           │
+                           ▼
+                     🔐 SECURE
 ```
 
 ---
 
-## 🔄 CI/CD
+# ⚡ DevOps & CI/CD
 
-The portfolio can be integrated with a simple CI/CD workflow using GitHub Actions.
+I'm currently building my DevOps knowledge by working with:
 
-Example workflow:
+```text
+🐧 Linux
+   ↓
+🔧 Git & GitHub
+   ↓
+🐳 Docker
+   ↓
+⚙️ CI/CD
+   ↓
+☁️ Cloud
+   ↓
+🏗️ Infrastructure as Code
+```
+
+### GitHub Actions
+
+Example validation workflow:
 
 ```yaml
 name: Portfolio CI
@@ -288,61 +384,230 @@ on:
       - main
 
 jobs:
-  build:
+  validate:
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Validate project
+      - name: Validate project structure
         run: |
           echo "Portfolio validation started"
+
           test -f index.html
           test -f css/style.css
           test -f js/script.js
+
           echo "Portfolio validation completed"
-```
-
-If your repository actually uses this workflow, you can add a workflow status badge. GitHub supports workflow status badges directly in repository READMEs.
-
-```markdown
-![CI](https://github.com/YOUR_USERNAME/YOUR_REPOSITORY/actions/workflows/ci.yml/badge.svg)
 ```
 
 ---
 
-## ⚙️ Getting Started
+# 📂 Project Structure
 
-### 1. Clone the repository
+```text
+portfolio/
+│
+├── 📄 index.html
+│
+├── 📁 css/
+│   └── 🎨 style.css
+│
+├── 📁 js/
+│   └── ⚡ script.js
+│
+├── 📁 assets/
+│   ├── 🖼️ images/
+│   ├── 🎨 icons/
+│   └── 📄 resume/
+│
+├── 📄 README.md
+└── 📄 LICENSE
+```
+
+---
+
+# 🖥️ Portfolio Sections
+
+```text
+🏠 Home
+│
+├── 👋 Hero
+│
+├── 🧑‍💻 About Me
+│
+├── 🛠️ Skills
+│
+├── 💼 Experience
+│
+├── 🚀 Projects
+│
+├── 🎓 Education
+│
+├── 🎨 Creative Skills
+│
+└── 📩 Contact
+```
+
+---
+
+# 📸 Portfolio Preview
+
+<p align="center">
+  <img src="assets/images/portfolio-preview.png" alt="Portfolio Preview" width="95%">
+</p>
+
+<p align="center">
+  <i>Replace the image above with your latest portfolio screenshot.</i>
+</p>
+
+---
+
+# 📚 What I'm Currently Learning
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### ☁️ DevOps
+
+```text
+✓ Linux
+✓ Git & GitHub
+✓ Docker
+✓ CI/CD
+✓ Cloud
+✓ Infrastructure as Code
+```
+
+</td>
+
+<td width="33%" valign="top">
+
+### 🔐 Cybersecurity
+
+```text
+✓ Networking
+✓ Linux
+✓ Nmap
+✓ Wireshark
+✓ Network Security
+```
+
+</td>
+
+<td width="33%" valign="top">
+
+### 💻 Development
+
+```text
+✓ Python
+✓ Backend Development
+✓ APIs
+✓ Databases
+✓ Software Development
+```
+
+</td>
+</tr>
+</table>
+
+---
+
+# 🎓 Education
+
+### B.E. — Computer Science & Engineering
+
+**C. Abdul Hakeem College of Engineering & Technology**
+
+📅 **2023 — 2027**
+
+---
+
+# 📊 Portfolio Highlights
+
+| Area           | Technologies                             |
+| -------------- | ---------------------------------------- |
+| 💻 Development | Python • HTML • CSS • JavaScript         |
+| 🎨 Design      | Figma • Canva                            |
+| ☁️ DevOps      | Docker • GitHub Actions • CI/CD          |
+| 🔐 Security    | Networking • Linux • Nmap • Wireshark    |
+| 🗄️ Database   | SQL • SQLite • MySQL                     |
+| ☁️ Cloud       | Google Cloud • Cloud Fundamentals        |
+| 🔧 Tools       | Git • GitHub • VS Code                   |
+| 🎬 Creative    | CapCut • DaVinci Resolve • After Effects |
+
+---
+
+# 📈 GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="170">
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" width="70%">
+</p>
+
+---
+
+# 🌱 My Current Focus
+
+```text
+┌─────────────────────────────────────────────┐
+│                                             │
+│  💻 Improve Software Development            │
+│                                             │
+│  ☁️ Build Strong DevOps Fundamentals        │
+│                                             │
+│  🔐 Strengthen Cybersecurity Knowledge      │
+│                                             │
+│  🧠 Practice Problem Solving & DSA          │
+│                                             │
+│  🎨 Improve UI/UX Design                    │
+│                                             │
+│  🚀 Build Real-World Projects               │
+│                                             │
+└─────────────────────────────────────────────┘
+```
+
+---
+
+# ⚙️ Run Locally
+
+### 1️⃣ Clone the repository
 
 ```bash
 git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
 ```
 
-### 2. Navigate to the project
+### 2️⃣ Enter the project
 
 ```bash
 cd YOUR_REPOSITORY
 ```
 
-### 3. Open the portfolio
+### 3️⃣ Open the portfolio
 
-For a simple static portfolio, open:
+Simply open:
 
 ```text
 index.html
 ```
 
-directly in your browser.
+in your browser.
 
-Or use VS Code Live Server.
+### Or use VS Code Live Server
+
+Open the project in VS Code and launch it using **Live Server**.
 
 ---
 
-## 🔧 Local Development
+# 🐍 Python Local Server
 
-If you have Python installed:
+If Python is installed:
 
 ```bash
 python -m http.server 8000
@@ -356,108 +621,100 @@ http://localhost:8000
 
 ---
 
-## 🌱 Git Workflow
+# 🔧 Git Workflow
 
 ```bash
+# Check changes
 git status
 
+# Stage files
 git add .
 
+# Commit
 git commit -m "Update portfolio"
 
+# Push
 git push origin main
 ```
 
 ---
 
-## 📈 Future Improvements
+# 🔐 Security
 
-* [ ] Add dark/light theme
-* [ ] Add project filtering
-* [ ] Add animated skill cards
-* [ ] Add downloadable resume
-* [ ] Add contact form
-* [ ] Add backend for contact form
-* [ ] Add analytics
-* [ ] Add CI/CD deployment
-* [ ] Add accessibility improvements
-* [ ] Improve SEO
-* [ ] Add blog section
-* [ ] Add project case studies
+This repository should **never contain**:
 
----
+* ❌ API keys
+* ❌ Passwords
+* ❌ Access tokens
+* ❌ Private credentials
+* ❌ Secret configuration files
 
-## 🔐 Security
+For production repositories, consider enabling:
 
-This repository does not contain sensitive credentials, API keys, passwords, or private configuration.
-
-For production repositories, consider enabling GitHub's security features such as **secret scanning, push protection, Dependabot, and code scanning**.
+* 🔎 Secret Scanning
+* 🛡️ Push Protection
+* 🤖 Dependabot
+* 🔍 Code Scanning
+* 🔐 Repository Security Policies
 
 ---
 
-## 📚 What I'm Currently Learning
+# 🗺️ Roadmap
 
 ```text
-DevOps
- ├── Linux
- ├── Git & GitHub
- ├── Docker
- ├── CI/CD
- ├── Cloud
- └── Infrastructure as Code
-
-Cybersecurity
- ├── Networking
- ├── Nmap
- ├── Wireshark
- └── Network Security
-
-Development
- ├── Python
- ├── Backend Development
- ├── APIs
- └── Database Systems
+Portfolio Improvements
+│
+├── [ ] 🌙 Dark / Light Theme
+├── [ ] 🔎 Project Filtering
+├── [ ] ✨ Animated Skill Cards
+├── [ ] 📄 Downloadable Resume
+├── [ ] 📩 Contact Form
+├── [ ] ⚙️ Contact Backend
+├── [ ] 📊 Analytics
+├── [ ] 🚀 Automated Deployment
+├── [ ] ♿ Accessibility Improvements
+├── [ ] 🔍 SEO Improvements
+├── [ ] ✍️ Blog Section
+└── [ ] 📚 Project Case Studies
 ```
 
 ---
 
-## 🎓 Education
-
-**B.E. Computer Science & Engineering**
-
-C. Abdul Hakeem College of Engineering & Technology
-
-**2023 — 2027**
-
----
-
-## 🤝 Connect With Me
+# 🤝 Let's Connect
 
 <p align="center">
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
 
-  <a href="https://www.linkedin.com/in/YOUR_USERNAME/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</a>
 
-  <a href="mailto:YOUR_EMAIL@example.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+<a href="https://www.linkedin.com/in/YOUR_USERNAME/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+
+<a href="mailto:YOUR_EMAIL@example.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+</a>
+
+</p>
+
+<p align="center">
+  <a href="https://ashfaq-ahmed02.github.io/new-portfoliome/">
+    🌐 <strong>Visit My Portfolio</strong>
   </a>
 </p>
 
 ---
 
-## ⭐ Support
+# ⭐ Support
 
-If you find this project useful or interesting, consider giving the repository a ⭐.
+If you find this project interesting or useful, consider giving the repository a ⭐.
 
-It helps support the project and encourages me to keep building.
+It helps support the project and motivates me to keep building, learning and creating.
 
 ---
 
-## 📄 License
+# 📄 License
 
 This project is available under the **MIT License**.
 
@@ -466,36 +723,13 @@ See the `LICENSE` file for more information.
 ---
 
 <p align="center">
-  <strong>Designed & Built by Ashfaq Ahmed</strong>
+
+### ✦ Designed & Built by Ashfaq Ahmed
+
+**Building • Learning • Creating • Securing**
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:111827&height=120&section=footer" width="100%">
+
 </p>
-
-<p align="center">
-  <sub>Building • Learning • Creating • Securing</sub>
-</p>
-```
-
-### One important correction to your badge
-
-Your original:
-
-```markdown
-[![No Framework]\([https://img.shields.io/badge/framework-none-3ee08a?style=flat-square)\](#tech-stack](https://img.shields.io/badge/framework-none-3ee08a?style=flat-square\)]\(#tech-stack))
-```
-
-is malformed.
-
-Use this instead:
-
-```markdown
-[![No Framework](https://img.shields.io/badge/framework-none-3ee08a?style=flat-square)](#tech-stack)
-```
-
-Or, for the more polished version I used above:
-
-```markdown
-<img src="https://img.shields.io/badge/Framework-None-3ee08a?style=for-the-badge" alt="Framework">
-```
-
-I also intentionally used **GitHub-friendly Markdown/HTML**, clear sectioning, badges, code blocks, and scannable project information, which aligns with GitHub's current README guidance.
-
-**Replace these placeholders before pushing:** `YOUR_USERNAME`, `YOUR_REPOSITORY`, LinkedIn username, and email. Also remove any technologies/projects from the README that aren't actually present in your portfolio.
